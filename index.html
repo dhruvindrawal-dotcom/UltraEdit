@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>first web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+
+        .upper {
+            background-color: rgb(244, 214, 44);
+            display: flex;
+            align-content: center;
+            justify-content: center;
+            position: sticky;
+            padding: 10px;
+
+        }
+
+        .main {
+
+            margin: 10px;
+            
+
+        }
+
+        .container {
+            margin-top: 20px;
+            border: 2px solid rgb(194, 200, 200);
+            padding: 10px;
+            background-color: rgb(233, 239, 239);
+            margin-left: 50px;
+            margin-right: 50px;
+            border-radius: 9px;
+           
+
+
+
+
+        }
+
+        .items {
+            display: inline-block;
+
+            font-size: smaller;
+            
+            
+        }
+
+        .yellow {
+            background-color: rgb(244, 214, 44);
+            padding: 9px;
+            margin-left: 2px;
+            margin-right: 2px;
+            font-size: x-small;
+            font-weight: bold;
+            border-radius: 9px;
+           
+        }
+
+        .interior {
+            margin-left: 200px;
+            margin-right: 50px;
+            
+
+        }
+
+        .int {
+            margin-left: 300px;
+            
+
+        }
+
+        .ultra {
+            margin-left: 50px;
+             
+        }
+
+        .english {
+            margin-right: 50px;
+          
+        }
+
+        .ppp {
+            margin-right: 22px;
+            margin-left: 22px;
+            
+        }
+
+        .middle {
+            display: block;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 30px;
+        }
+
+        .bold {
+            font-size: 50px;
+            margin-right: 15px;
+        }
+
+        .lowermiddle {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 30px;
+            font-weight: lighter;
+        }
+
+        .part {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: lighter;
+
+
+
+        }
+
+        .download {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: lighter;
+            margin: 35px;
+            background-color: rgb(244, 214, 44);
+            margin-left: 590px;
+            margin-right: 590px;
+            padding: 15px;
+            border-radius: 10px;
+
+
+        }
+
+        .lower {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .parent {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            grid-template-rows: repeat(6, 1fr);
+            gap: 8px;
+            margin-right: 50px;
+            margin-left: 50px;
+            margin-top: 30px;
+
+        }
+
+        .div1 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            background-color: rgb(233, 239, 239);
+            border-radius: 10px;
+        }
+
+        .div2 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            grid-column-start: 3;
+            background-color: rgb(233, 239, 239);
+            border-radius: 10px;
+        }
+
+        .div3 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            grid-column-start: 5;
+            background-color: rgb(233, 239, 239);
+            border-radius: 10px;
+        }
+
+        .div4 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            grid-row-start: 3;
+            background-color: rgb(233, 239, 239);
+            border-radius: 10px;
+
+        }
+
+        .div5 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            grid-column-start: 3;
+            grid-row-start: 3;
+            background-color: rgb(233, 239, 239);
+            border-radius: 10px;
+        }
+
+        .div6 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            grid-column-start: 5;
+            grid-row-start: 3;
+            background-color: rgb(233, 239, 239);
+            border-radius: 10px;
+        }
+
+        .div7 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            grid-row-start: 5;
+            background-color: rgb(233, 239, 239);
+            border-radius: 10px;
+        }
+
+        .div9 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            grid-column-start: 5;
+            grid-row-start: 5;
+            background-color: rgb(233, 239, 239);
+            border-radius: 10px;
+        }
+
+        .div10 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            grid-column-start: 3;
+            grid-row-start: 5;
+            background-color: rgb(233, 239, 239);
+            border-radius: 10px;
+        }
+
+        .block {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 15px;
+            font-size: larger;
+        }
+
+        .color {
+            background-color: rgb(244, 214, 44);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 155px;
+            margin-left: 155px;
+            border-radius: 5px;
+            margin-top: 15px;
+            margin-bottom: 15px;
+            padding: 10px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="upper">
+        UE core & Enterorices subscription: Get 100% Off on your second year
+    </div>
+    <div class="main">
+        <nav class="container">
+
+            <div class="items ultra">
+
+              🌞 UltraEdit
+
+            </div>
+
+
+            <span class="items interior">
+                <span class="ppp">Product ></span>
+                <span class="ppp">Buy Support ></span>
+                <span class="ppp">Learn ></span>
+                <span class="ppp">Company ></span>
+            </span>
+            <span class="items int">
+                <p class="yellow">Download</p>
+
+
+
+            </span>
+            <span class="items english">🌐 English</span>
+
+
+        </nav>
+
+    </div>
+    <div class="middle">
+        <span class="bold">Download UltraEdit for Windows</span>
+        <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/image-1-1-1.svg" alt="">
+    </div>
+    <div class="lowermiddle">Download and try UltraEdit before you buy it! This download </div>
+    <div class="part">includes the full windows version of the text
+        editor</div>
+    <span class="download">Download Mac or Linux version</span>
+    <div class="lower">
+        <span><img width="120px" src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE_Site-Logo-1.png"
+                alt=""></span>
+        <span>Download UltraEdit v2025.2 (released 2026-01-29) | Latest changes </span>
+
+
+
+    </div>
+    <div class="parent">
+        <div class="div1">
+            <div class="block">English</div>
+            <div class="block">Include all languages</div>
+            <div class="color">Download 64-bit</div>
+        </div>
+        <div class="div2">
+            <div class="block">Deutsch</div>
+            <div class="block">German</div>
+            <div class="color">Download 64-bit</div>
+        </div>
+        <div class="div3">
+            <div class="block">Italiano</div>
+            <div class="block">Italian</div>
+            <div class="color">Download 64-bit</div>
+        </div>
+        <div class="div4">
+            <div class="block">English</div>
+            <div class="block">Include all languages</div>
+            <div class="color">Download 64-bit</div>
+        </div>
+        <div class="div5">
+            <div class="block">English</div>
+            <div class="block">Include all languages</div>
+            <div class="color">Download 64-bit</div>
+        </div>
+        <div class="div6">
+            <div class="block">English</div>
+            <div class="block">Include all languages</div>
+            <div class="color">Download 64-bit</div>
+        </div>
+        <div class="div7">
+            <div class="block">English</div>
+            <div class="block">Include all languages</div>
+            <div class="color">Download 64-bit</div>
+        </div>
+        <div class="div9">
+            <div class="block">English</div>
+            <div class="block">Include all languages</div>
+            <div class="color">Download 64-bit</div>
+        </div>
+        <div class="div10">
+            <div class="block">English</div>
+            <div class="block">Include all languages</div>
+            <div class="color">Download 64-bit</div>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>
